@@ -1,0 +1,64 @@
+:root{color-scheme:dark;--rose:#8f3146;--cream:#f7e5ce;--gold:#ffc76e;--dark:#1a0d1a;--paper:#f8ecd7}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--dark);color:var(--cream);font-family:Georgia,'Times New Roman',serif}button{font:inherit}.experience{position:relative;width:100%;height:100svh;min-height:480px;overflow:hidden;background:#20101d}.room{position:relative;margin:auto;width:min(100vw,560px);height:100svh;overflow:hidden;background:#251123;isolation:isolate}.bedroom{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated;user-select:none;pointer-events:none}.ambience{position:absolute;inset:0;pointer-events:none}.fire-glow{position:absolute;left:5%;top:58%;width:20%;height:14%;border-radius:50%;background:#ff9e3b35;filter:blur(14px);mix-blend-mode:screen;animation:fire 1.2s ease-in-out infinite alternate}.light-glow{position:absolute;left:22%;top:11%;width:56%;height:3%;border-radius:50%;background:#ffe18c52;filter:blur(9px);mix-blend-mode:screen;animation:lights 2.4s ease-in-out infinite alternate}.cat-breath{position:absolute;left:22%;top:77%;width:24%;height:5%;border-radius:50%;background:#ffc78512;animation:breath 3s ease-in-out infinite}.record-disc{position:absolute;left:76.5%;top:29.5%;width:9%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#17131e 0 2px,#28202d 3px 4px);box-shadow:0 0 0 2px #211925,0 0 0 3px #b1384944;animation:spin 8s linear infinite;mix-blend-mode:screen;opacity:.8}.rudri{position:absolute;z-index:2;width:min(39vw,190px);height:min(48svh,430px);transform:translate(-50%,-50%);object-fit:contain;image-rendering:pixelated;user-select:none;pointer-events:none;transition:opacity .32s ease,filter .35s}.gift-target{position:absolute;z-index:3;left:54%;top:82%;width:min(35vw,170px);height:min(19svh,165px);transform:translate(-50%,-50%);border:0;border-radius:50%;background:transparent;touch-action:manipulation;cursor:pointer}.gift-sheen{position:absolute;inset:12%;border-radius:48%;box-shadow:0 0 0 0 #ffd9a000;transition:box-shadow .3s}.gift-target:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.gift-target:active .gift-sheen,.gift-target.opening .gift-sheen{box-shadow:0 0 32px 13px #ffd98a77;animation:box-open .6s ease-in-out}.hint{position:absolute;z-index:4;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);margin:0;padding:9px 14px;border:1px solid #f8d49b55;border-radius:30px;background:#1c0e1de8;color:#ffedda;font:12px/1.3 system-ui,sans-serif;white-space:nowrap;box-shadow:0 4px 20px #11081066}.postcard-rise{position:absolute;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);width:min(84vw,370px);animation:rise-from-gift .8s cubic-bezier(.2,.8,.2,1) both}.postcard-preview{position:relative;display:grid;justify-items:center;gap:10px;min-height:138px;padding:20px 20px 16px;border:1px solid #e5c69d;background:var(--paper);color:#59323a;box-shadow:0 14px 42px #130813a8;font-size:17px;text-align:center}.postcard-stamp{position:absolute;right:12px;top:8px;color:#a94c56}.small-button{border:1px solid #e2bd9066;border-radius:4px;background:linear-gradient(145deg,#974153,#70293d);color:#fff4e5;padding:11px 15px;font:600 12px system-ui,sans-serif;box-shadow:0 5px 15px #240c16aa;touch-action:manipulation;cursor:pointer}.postcard{position:absolute;z-index:7;inset:0;display:grid;place-items:center;padding:18px;background:#130b18bf;animation:appear .35s ease-out both}.postcard[hidden],.postcard-rise[hidden],.hoodie-pickup[hidden]{display:none}.paper{width:min(88vw,430px);max-height:84svh;overflow:auto;padding:clamp(23px,7vw,38px);background:var(--paper);color:#4e3031;border:1px solid #e3c9a7;box-shadow:0 22px 70px #0b050de0}.paper-kicker{font:600 9px system-ui,sans-serif;letter-spacing:.18em}.paper h1{font-size:clamp(32px,9vw,42px);font-weight:400;margin:23px 0 17px}.postcard-copy{font-size:clamp(15px,4.5vw,18px);line-height:1.7}.postcard-copy p{margin:0 0 14px}.missing-copy{color:#795b50;font:12px/1.6 system-ui,sans-serif}.missing-copy code{overflow-wrap:anywhere}.signature{text-align:right;font-style:italic;margin:22px 0}.hoodie-pickup{position:absolute;z-index:6;left:50%;top:79%;transform:translate(-50%,-50%);width:min(40vw,190px);display:grid;justify-items:center;gap:8px;padding:10px 12px;border:1px solid #f5d8a754;background:#20101dcc;box-shadow:0 8px 28px #0e0710a8;animation:rise-from-gift .75s cubic-bezier(.2,.8,.2,1) both}.hoodie-pickup p{margin:0;font:11px system-ui,sans-serif}.hoodie-pickup img{width:100%;height:min(25svh,180px);object-fit:contain;image-rendering:pixelated;touch-action:none;cursor:grab;user-select:none;-webkit-user-drag:none}.hoodie-pickup img:active{cursor:grabbing}.hoodie-pickup .small-button{padding:9px 13px}.fade{position:absolute;z-index:9;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity 2.2s ease}.fade.active{opacity:1}.booth{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:18px 16px;text-align:center;background:radial-gradient(ellipse at 50% 40%,#542535,#241320 70%,#170b17);animation:appear 1.2s ease both}.booth[hidden]{display:none}.booth-kicker{margin:0;color:#f5c887;font:600 9px system-ui,sans-serif;letter-spacing:.2em}.booth h2{margin:2px 0;font-size:clamp(22px,6vw,32px);font-weight:400}.photo-strip{display:block;width:auto;height:min(70svh,690px);max-width:min(88vw,440px);object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 14px 34px #08040aaf)}.booth-caption{margin:0;color:#e8c9b4;font:italic 13px Georgia,serif}.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@keyframes fire{from{opacity:.48;transform:scale(.93)}to{opacity:.92;transform:scale(1.08)}}@keyframes lights{from{opacity:.35}to{opacity:.8}}@keyframes breath{50%{transform:scale(1.04,.92)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes box-open{0%,100%{transform:scale(1)}45%{transform:scale(1.1) rotate(-1deg)}}@keyframes rise-from-gift{from{opacity:0;transform:translate(-50%,38vh) scale(.72)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}@keyframes appear{from{opacity:0}to{opacity:1}}@media(min-width:560px){.room{box-shadow:0 0 100px #0a050c}.rudri{width:184px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+
+
+/* Focused pixel-art polish and single-sprite alignment */
+.rudri{width:auto;height:auto;max-width:none;max-height:none;transform:none;filter:none;mix-blend-mode:normal;box-shadow:none;object-fit:fill;transition:opacity .24s ease}
+@media(min-width:560px){.rudri{width:auto}}
+.window-stars,.fairy-glows{position:absolute;inset:0;pointer-events:none}
+.window-star,.fairy-glow{position:absolute;display:block;pointer-events:none}
+.window-star{width:3px;height:3px;background:#ffe5a0;box-shadow:0 0 3px 1px #ffd97677;animation:star-shimmer 3.8s ease-in-out var(--delay) infinite alternate}
+.fairy-glow{width:30px;height:30px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#ffe39b66 0, #ffce6c24 28%, transparent 70%);filter:blur(3px);mix-blend-mode:screen;animation:fairy-glow 3.7s ease-in-out var(--delay) infinite alternate}
+.record-disc{width:90px;height:90px;transform:translate(-50%,-50%);border:0;border-radius:50%;box-shadow:none;background-repeat:no-repeat;clip-path:circle(50%);mix-blend-mode:normal;opacity:1;animation:record-spin 11s linear infinite}
+@keyframes star-shimmer{from{opacity:.34}to{opacity:.82}}
+@keyframes fairy-glow{from{opacity:.34}to{opacity:.78}}
+@keyframes record-spin{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.window-star,.fairy-glow,.record-disc,.fire-glow,.cat-breath{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* Pixel-style postcard and small controls, retaining the parchment sheet */
+.paper,.postcard-preview{font-family:"Courier New",monospace;border-radius:0;box-shadow:4px 4px 0 #2a1720,inset 0 0 0 2px #e7cfaa}
+.paper{border:2px solid #745044;background:var(--paper);color:#4e3031}
+.paper-kicker{font:700 10px/1.5 "Courier New",monospace;letter-spacing:.12em}
+.paper h1{font:700 clamp(23px,7vw,30px)/1.25 "Courier New",monospace;letter-spacing:-.05em}
+.postcard-copy{font:16px/1.6 "Courier New",monospace;letter-spacing:-.035em}
+.signature{display:block;color:#4e3031;font:700 16px/1.5 "Courier New",monospace;letter-spacing:-.035em;text-align:right}
+.signature::before,.signature::after{content:none!important;display:none!important}
+.small-button,.hint,.postcard-preview button{font-family:"Courier New",monospace;border-radius:0}
+.small-button{background:#87364a;border:2px solid #edd4ad;box-shadow:3px 3px 0 #311821}
+.postcard-preview{border:2px solid #745044}
+.music-toggle{position:absolute;z-index:20;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));min-width:44px;min-height:42px;padding:7px 10px;border:2px solid #f0d3a7;border-radius:0;background:#341925eF;color:#ffe5c7;box-shadow:3px 3px 0 #180b16;font:700 13px/1 "Courier New",monospace;touch-action:manipulation}
+.music-toggle:focus-visible{outline:2px solid #ffe09c;outline-offset:3px}
+.music-toggle:disabled{opacity:.64}
+.music-play{position:absolute;z-index:20;top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));min-height:42px;padding:7px 10px;border:2px solid #f0d3a7;border-radius:0;background:#341925ef;color:#ffe5c7;box-shadow:3px 3px 0 #180b16;font:700 12px/1.2 ui-monospace,"Courier New",monospace;touch-action:manipulation;cursor:pointer}
+.music-play:focus-visible{outline:2px solid #ffe09c;outline-offset:3px}
+.music-play:disabled{opacity:.64}
+
+/* Normalize the visible character body across the supplied transparent PNG canvases. */
+.rudri{object-fit:fill;object-position:center bottom;transform:none;transform-origin:center bottom;filter:none;mix-blend-mode:normal;box-shadow:none;transition:opacity .24s ease}
+
+/* Shared, readable pixel-style type for every interface label and caption. */
+html,body,button{font-family:ui-monospace,"Courier New",monospace}
+.hint,.hoodie-pickup p,.postcard-preview,.paper,.paper-kicker,.paper h1,.postcard-copy,.signature,.small-button,.booth-kicker,.booth h2,.booth-caption{font-family:ui-monospace,"Courier New",monospace;font-style:normal}
+.hint,.hoodie-pickup p,.booth-kicker,.booth-caption{font-size:12px;line-height:1.5;letter-spacing:.015em}
+.booth h2{font-weight:700;letter-spacing:-.035em}
+.paper h1{font-weight:700}
+.postcard-copy{font-size:16px;line-height:1.65;letter-spacing:-.035em}
+.signature{font-size:16px;font-weight:700;letter-spacing:-.035em}
+.postcard-copy::selection,.signature::selection{background:#7a536b;color:#fff2dc}
+
+/* Keep rotation on the turntable record crop, around its centre; the mug and room stay still. */
+.record-disc{transform-origin:50% 50%;border-radius:50%;clip-path:ellipse(50% 50%);background-color:transparent;background-repeat:no-repeat;box-shadow:none;mix-blend-mode:normal}
+
+/* Display the unchanged five-frame source cleanly at its original aspect ratio. */
+.photo-strip{width:min(88vw,440px);height:auto;max-height:70svh;object-fit:contain;image-rendering:auto;filter:none}
+
+/* Foreground layering for the larger sprite and clear hoodie pickup card. */
+.rudri{z-index:4}
+.gift-target{z-index:7}
+.hint{z-index:8}
+.postcard-rise{z-index:9}
+.hoodie-pickup{z-index:3;top:27%;animation:hoodie-card-enter .4s ease both}
+.postcard{z-index:10}
+.fade{z-index:11}
+@keyframes hoodie-card-enter{from{opacity:0;transform:translate(-50%,-58%) scale(.98)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}

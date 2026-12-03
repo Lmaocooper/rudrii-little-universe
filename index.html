@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#220d1b"><meta name="description" content="A tiny interactive gift for Rudri.">
+  <title>Rudri’s Little Universe</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="experience" class="experience">
+  <section id="room" class="room scene" aria-label="A cozy pixel-art bedroom">
+    <button id="music-play" class="music-play" type="button" aria-label="Play Heather">Play Heather ♫</button>
+    <img id="bedroom" class="bedroom" src="assets/bedroom/bedroom_background.png.webp" alt="The approved burgundy and amber pixel-art bedroom, with a sleeping cat and heart-shaped present">
+    <div class="ambience" aria-hidden="true">
+      <i class="fire-glow"></i><i class="cat-breath"></i><i class="record-disc"></i>
+      <div class="window-stars">
+        <i class="window-star" data-sx="350" data-sy="405" style="--delay:0s"></i><i class="window-star" data-sx="455" data-sy="375" style="--delay:.7s"></i>
+        <i class="window-star" data-sx="580" data-sy="425" style="--delay:1.4s"></i><i class="window-star" data-sx="695" data-sy="380" style="--delay:2.1s"></i>
+        <i class="window-star" data-sx="785" data-sy="510" style="--delay:.35s"></i><i class="window-star" data-sx="385" data-sy="615" style="--delay:1.05s"></i>
+        <i class="window-star" data-sx="540" data-sy="710" style="--delay:1.75s"></i><i class="window-star" data-sx="750" data-sy="685" style="--delay:2.45s"></i>
+      </div>
+      <div class="fairy-glows">
+        <i class="fairy-glow" data-sx="45" data-sy="180" style="--delay:0s"></i><i class="fairy-glow" data-sx="170" data-sy="220" style="--delay:.42s"></i>
+        <i class="fairy-glow" data-sx="300" data-sy="185" style="--delay:.84s"></i><i class="fairy-glow" data-sx="435" data-sy="240" style="--delay:1.26s"></i>
+        <i class="fairy-glow" data-sx="570" data-sy="190" style="--delay:1.68s"></i><i class="fairy-glow" data-sx="710" data-sy="225" style="--delay:2.1s"></i>
+        <i class="fairy-glow" data-sx="850" data-sy="185" style="--delay:2.52s"></i><i class="fairy-glow" data-sx="1015" data-sy="170" style="--delay:2.94s"></i>
+      </div>
+    </div>
+    <img id="rudri" class="rudri" src="assets/character/equip_1_idle.png" alt="Rudri in her original outfit">
+    <button id="gift" class="gift-target" type="button" aria-label="Open the heart-shaped gift box"><span class="gift-sheen" aria-hidden="true"></span></button>
+    <p id="hint" class="hint">Tap the little heart</p>
+    <div id="postcard-rise" class="postcard-rise" hidden>
+      <div class="postcard-preview"><span class="postcard-stamp" aria-hidden="true">✿</span><span>A little note for Rudri</span><button id="read-postcard" class="small-button" type="button">Open postcard</button></div>
+    </div>
+    <div id="postcard" class="postcard" role="dialog" aria-modal="true" aria-labelledby="postcard-title" hidden>
+      <article class="paper">
+        <p class="paper-kicker">A LITTLE NOTE FOR YOU</p><h1 id="postcard-title">Dear Rudri,</h1>
+        <div id="postcard-copy" class="postcard-copy"></div>
+        <p id="signature" class="signature"></p>
+        <button id="close-postcard" class="small-button" type="button">Close postcard</button>
+      </article>
+    </div>
+    <div id="hoodie-pickup" class="hoodie-pickup" hidden>
+      <p>Something soft for you</p>
+      <img id="hoodie-item" src="assets/character/hoodie_front.png" alt="White cherry-blossom hoodie. Drag it onto Rudri or tap Wear it." draggable="false">
+      <button id="wear" class="small-button" type="button">Tap to wear</button>
+    </div>
+    <div id="fade" class="fade" aria-hidden="true"></div>
+  </section>
+  <button id="music-toggle" class="music-toggle" type="button" aria-label="Mute music" aria-pressed="false" title="Mute music">♫</button>
+  <span id="music-status" class="sr-only" aria-live="polite"></span>
+  <audio id="music" loop preload="none"><source src="assets/audio/heather.mp3.mp3" type="audio/mpeg"></audio>
+  <section id="booth" class="booth scene" aria-label="Photo-booth keepsake" hidden>
+    <p class="booth-kicker">A LITTLE UNIVERSE, MADE FOR RUDRI</p><h2>A little moment, kept.</h2>
+    <img class="photo-strip" src="assets/photobooth/rudri-photobooth.png" alt="The approved pixel-art photo booth strip of Rudri">
+    <p class="booth-caption">a little strip, saved for you ✿</p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
